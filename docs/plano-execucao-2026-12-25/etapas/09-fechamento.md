@@ -9,7 +9,7 @@
 - **Objetivo de negócio:** quem lê o roadmap sabe o que está entregue, o que está em andamento e o que espera decisão.
 - **Tipo:** docs · **Risco:** R0 · **Esforço:** P · **Aprovação humana:** não
 - **Decisão pendente:** nenhuma
-- **Contexto mínimo (da fonte):** E032 já corrigiu as afirmações falsas da seção "Entregue"; aqui entra o resultado das ondas 1 a 8.
+- **Contexto mínimo (da fonte):** E031 já corrigiu as afirmações falsas da seção "Entregue"; aqui entra o resultado das ondas 1 a 8.
 - **Escopo — fazer:**
   1. Reescrever as seções de `docs/ROADMAP.md` em três listas: entregue e verificado (com a etapa), bloqueado por decisão (com Dxx), não planejado.
 - **Escopo — NÃO fazer:** não listar como entregue item sem etapa concluída no CSV; não prometer data.
@@ -17,7 +17,7 @@
 - **Checklist de conclusão:**
   - [ ] Cada linha de "entregue" cita uma etapa com status concluída no CSV (conferência por script ou à mão, anexada)
   - [ ] PR mergeada na `main`
-  - [ ] Inventário atualizado: MP-C3 → resolvido (E032, E191)
+  - [ ] Inventário atualizado: MP-C3 → resolvido (E031, E191)
 - **Evidência a anexar no fechamento:** link da PR.
 - **Rollback:** reverter a PR.
 - **Se travar:** registrar o bloqueio na etapa, não pular para outra etapa, não ampliar escopo.
@@ -39,7 +39,7 @@
   - [ ] `rg -c "NÃO FOI VERIFICADO|NÃO VERIFICADO" AGENTS.md docs/agentes` registrado antes e depois; cada ocorrência restante tem motivo
   - [ ] `rg -n "workers.dev|eyJ" AGENTS.md docs/agentes` → 0 ocorrências
   - [ ] PR mergeada na `main`
-  - [ ] Inventário atualizado: OBS-AG-21 → resolvido (E033, E192)
+  - [ ] Inventário atualizado: OBS-AG-21 → resolvido (E032, E192)
 - **Evidência a anexar no fechamento:** link da PR, contagens.
 - **Rollback:** reverter a PR.
 - **Se travar:** registrar o bloqueio na etapa, não pular para outra etapa, não ampliar escopo.
@@ -51,7 +51,7 @@
 - **Objetivo de negócio:** quem conhece o sistema pelo README não é induzido a esperar integração que não existe.
 - **Tipo:** docs · **Risco:** R0 · **Esforço:** P · **Aprovação humana:** não
 - **Decisão pendente:** nenhuma
-- **Contexto mínimo (da fonte):** E031 corrigiu as afirmações sobre integrações e SSO; aqui o README passa a refletir o resultado final das decisões D04, D05 e D06.
+- **Contexto mínimo (da fonte):** E030 corrigiu as afirmações sobre integrações e SSO; aqui o README passa a refletir o resultado final das decisões D04, D05 e D06.
 - **Escopo — fazer:**
   1. Para cada integração citada, escrever "ativa", "disponível mediante configuração" ou remover, conforme o CSV e as decisões.
   2. Atualizar números citados (funções, testes, páginas) com contagens do HEAD.
@@ -61,7 +61,7 @@
   - [ ] Tabela integração × situação no README × etapa/decisão que comprova
   - [ ] Cada número do README acompanhado do comando que o gera (na PR)
   - [ ] PR mergeada na `main`
-  - [ ] Inventário atualizado: RD-ENT-01, RD-ENT-02 → resolvido (E031, E032, E193)
+  - [ ] Inventário atualizado: RD-ENT-01, RD-ENT-02 → resolvido (E030, E031, E193)
 - **Evidência a anexar no fechamento:** link da PR.
 - **Rollback:** reverter a PR.
 - **Se travar:** registrar o bloqueio na etapa, não pular para outra etapa, não ampliar escopo.
@@ -210,7 +210,7 @@
   - [ ] Aviso de "histórico" presente nas 11 fontes listadas no cabeçalho do plano (`rg -l` anexado)
   - [ ] `PROXIMO_CICLO.md` contém todos os itens com situação final diferente de "resolvido" ou "descartado por decisão" (contagem = a de E196)
   - [ ] PR mergeada na `main`
-  - [ ] Inventário atualizado: OBS-AG-22, MP-M10 → resolvido (E033, E191, E200)
+  - [ ] Inventário atualizado: OBS-AG-22, MP-M10 → resolvido (E033, E200)
 - **Evidência a anexar no fechamento:** link da PR, contagens.
 - **Rollback:** reverter a PR.
 - **Se travar:** registrar o bloqueio na etapa, não pular para outra etapa, não ampliar escopo.
